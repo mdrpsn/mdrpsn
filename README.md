@@ -1,64 +1,42 @@
 # Michael Rupisan
 
-### I build the systems that answer emails, log leads, and chase follow-ups — so your team doesn't have to.
+### Full-stack developer. I build and run software for my restaurant and a pickleball club.
 
-I design and ship AI-powered automation for small businesses: support inboxes that draft
-their own replies, leads that get logged and followed up on the moment they arrive, and
-the manual busywork that quietly eats an ops team's day.
+I'm based in the Philippines. I own a restaurant business and organize a pickleball club, and I build the tools both run on. I don't have paid client work yet, so everything below is my own work, public so you can read the code and the test notes.
 
 ---
 
-## Real builds, not mockups
+## What I've built
 
-**[Gmail support agent →](https://github.com/mdrpsn/AI-Automation/tree/main/gadgets-more-customer-support)**
-Watches a support inbox, tells a real question apart from small talk, answers it using
-the business's own policy documents, and drafts the reply for a human to approve — it
-never sends anything on its own. Built and tested against real emails, end to end.
+**[Got Cha Dink Club loyalty app](https://github.com/mdrpsn/gcdc-loyalty-app)** (live, pilot started October 2026)
+Players sign up by email, register for OpenPlay sessions, and submit attendance. Admins approve it, and approved attendance drives rewards and milestones. Django, PostgreSQL, deployed on Render with a scheduled backup job. Recent changes go through pull requests with a GitHub Actions check.
 
-**[Raffle slot app →](https://github.com/mdrpsn/raffle-web-form)**
-A live raffle system for a pickleball club: customers pick numbers on a real-time board, pay
-by GCash and upload proof, and the organiser approves payments from an admin page. It runs
-on a static site, Google Apps Script and a Google Sheet, so hosting costs nothing. Tested end
-to end on the live site, including the failure cases: double bookings, lost replies on mobile
-data, and slow cold starts. **[See it live →](https://raffleslotform.pages.dev)**
+**[Raffle slot app](https://github.com/mdrpsn/raffle-web-form)** ([live](https://raffleslotform.pages.dev))
+Built for the same club and in real use: 61 of 100 numbers paid as of October 12, 2026. Customers pick numbers on a live board, pay by GCash and upload proof, and the organizer approves payments. Static site, Google Apps Script, and a Google Sheet, so hosting costs nothing. I tested the failure cases: double bookings, lost replies on mobile data, and slow cold starts.
 
-More builds land in **[AI-Automation →](https://github.com/mdrpsn/AI-Automation)** as they ship.
+**Restoflow** (in development)
+A multi-branch POS and inventory system for my restaurant: recipe-based stock deduction, transfers between branches and a warehouse, purchasing, reports, and QR ordering. Next.js, TypeScript, PostgreSQL, Prisma. It has 122 passing tests. The production version holds real business data, so it's private. A public demo copy is coming.
+
+**[AI-Automation](https://github.com/mdrpsn/AI-Automation)**
+Smaller builds, each with a README that says what was tested and what wasn't: n8n workflows (support inbox, invoice follow-ups, lead intake), a shift scheduler, and a payroll engine in development. Also a [booking backend](https://github.com/mdrpsn/plumbing-ai-booking-assistant) in FastAPI with 24 tests.
 
 ---
 
 ## How I work
 
-Most automation "goes live" the moment it stops throwing errors — which is how a
-business ends up with a workflow silently dropping half its leads for three months
-before anyone notices.
-
-Every build goes through the same four gates before it touches a real inbox or a real
-customer:
-
-1. **Validate** — the logic is checked node by node, not just "does it run"
-2. **Verify** — every connection is inspected, never assumed correct
-3. **Test** — real data, real edge cases, before it's live
-4. **Activate** — only once the first three actually pass
-
-If a step doesn't have proof behind it, it doesn't ship.
+I don't call something done because it stopped throwing errors. I run it, test the edge cases, and write down what broke. Each README says what I verified and what I haven't.
 
 ---
 
-## What I actually build with
+## Tools
 
-n8n · Google Gemini / Claude · Gmail & Google Workspace APIs · Google Sheets ·
-Google Apps Script · Cloudflare Pages · JavaScript · webhook & API integrations
-
-Not a tech-stack wall — just what's actually running in client builds.
+TypeScript, Next.js, React, Python, Django, FastAPI, PostgreSQL, Prisma, n8n, Google Apps Script, Docker, GitHub Actions, Cloudflare. I use Claude Code while building, and I can explain the code in my repos.
 
 ---
 
-## Let's talk
+## Contact
 
-If your team is manually doing something an automation could do reliably — answering
-the same support questions, logging leads from email into a spreadsheet, chasing the
-same follow-up every week — that's what I build.
+Looking for junior to mid-level full-stack or automation roles. Happy to do a paid trial task.
 
-📩 **michaelrupisan2014@gmail.com**
-
-📍 Philippines (UTC+8)
+**michaelrupisan2014@gmail.com**
+Philippines (UTC+8)
