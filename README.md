@@ -30,7 +30,7 @@ I don't call something done because it stopped throwing errors. I run it, test t
 
 ## Tools
 
-TypeScript, Next.js, React, Python, Django, FastAPI, PostgreSQL, Prisma, n8n, Google Apps Script, Docker, GitHub Actions, Cloudflare. I use Claude Code while building, and I can explain the code in my repos.
+TypeScript, Next.js, React, Python, Django, FastAPI, PostgreSQL, Prisma, n8n, Google Apps Script, Docker, GitHub Actions, Cloudflare. I use Claude Code / Codex while building.
 
 ---
 
