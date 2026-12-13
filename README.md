@@ -4,7 +4,7 @@
 
 I'm based in the Philippines (UTC+8). I own a 5-branch restaurant business with a central commissary (20+ staff) and organize a pickleball club, and I build the systems both run on — which means my automations get judged on whether they survive a Friday service, not on whether they demo well. Everything below is public so you can read the code, architecture, and test/eval notes.
 
-**[michaelrupisan.vercel.app](https://michaelrupisan.vercel.app)** · **[LinkedIn](https://www.linkedin.com/in/michaelrupisan/)**
+**[michaelrupisan.vercel.app](https://michaelrupisan.vercel.app)** · **[LinkedIn](https://www.linkedin.com/in/aiautomationdev/)**
 
 ---
 
@@ -66,5 +66,5 @@ I build AI-natively with Claude Code / Antigravity / Codex and verify every syst
 
 Open to remote **AI-Native Growth Operator**, **AI Operations / Automation Engineer**, and **Workflow Systems** roles. Happy to do a paid trial task — it tells you more than an interview does.
 
-**michaelrupisan2014@gmail.com** · **[LinkedIn](https://www.linkedin.com/in/michaelrupisan/)**
+**michaelrupisan2014@gmail.com** · **[LinkedIn](https://www.linkedin.com/in/aiautomationdev/)**
 Philippines (UTC+8)
